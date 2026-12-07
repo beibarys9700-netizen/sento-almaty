@@ -4,13 +4,10 @@ import { ProductCard } from './ProductGrid'
 
 const CATS = [
   { id: 'all', label: { RU: 'Все модели', KZ: 'Барлық модельдер', EN: 'All' } },
-  { id: 'dresses', label: { RU: 'Вечерние платья', KZ: 'Кешкі көйлектер', EN: 'Evening Dresses' } },
-  { id: 'sets', label: { RU: 'Двойки и тройки', KZ: 'Екілік және үштіктер', EN: 'Sets (2 & 3 pcs)' } },
-  { id: 'cardigans', label: { RU: 'Кардиганы и кофты', KZ: 'Кардигандар мен кофталар', EN: 'Cardigans & Tops' } },
-  { id: 'jackets', label: { RU: 'Пиджаки и куртки', KZ: 'Пиджактар мен курткалар', EN: 'Blazers & Jackets' } },
+  { id: 'dresses', label: { RU: 'Платья', KZ: 'Көйлектер', EN: 'Dresses' } },
+  { id: 'trousers', label: { RU: 'Брюки', KZ: 'Шалбарлар', EN: 'Trousers' } },
   { id: 'skirts', label: { RU: 'Юбки', KZ: 'Белдемшелер', EN: 'Skirts' } },
-  { id: 'footwear', label: { RU: 'Обувь', KZ: 'Аяқ киім', EN: 'Footwear' } },
-  { id: 'sale', label: { RU: 'SALE', KZ: 'SALE', EN: 'SALE' } },
+  { id: 'jackets', label: { RU: 'Пиджаки', KZ: 'Пиджактар', EN: 'Blazers' } },
 ]
 
 export default function CatalogPage({
@@ -55,7 +52,7 @@ export default function CatalogPage({
   if (sort === 'asc') list = [...list].sort((a, b) => a.price - b.price)
   if (sort === 'desc') list = [...list].sort((a, b) => b.price - a.price)
 
-  const activeColors = ['all', 'black', 'brown', 'grey', 'navy', 'burgundy', 'beige', 'graphite', 'milk', 'white', 'red']
+  const activeColors = ['all', 'navy', 'brown', 'black', 'graphite', 'burgundy', 'print']
 
   return (
     <div className="pt-20 pb-20 max-w-[1440px] mx-auto px-4 md:px-6">

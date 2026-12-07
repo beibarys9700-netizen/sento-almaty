@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { BRAND } from '../brand.config'
 
 const SLIDES = [
+  '/sento/hero-3.jpg',
+  '/sento/hero-4.jpg',
   '/sento/hero-1.jpg',
   '/sento/hero-2.jpg',
 ]

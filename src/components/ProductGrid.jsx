@@ -28,7 +28,7 @@ export function ProductCard({ p, lang, onOpenPage, onQuickAdd, saved, onToggleSa
           src={imgs[0]}
           alt={p.name}
           loading="lazy"
-          className="absolute inset-0 w-full h-full object-contain p-1 brightness-[1.03] contrast-[1.02] mix-blend-multiply transition-transform duration-500 group-hover:scale-105"
+          className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
         />
 
         <button

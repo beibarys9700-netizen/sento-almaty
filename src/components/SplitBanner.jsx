@@ -40,9 +40,9 @@ export default function SplitBanner({ openCatalog, openSize }) {
   return (
     <section id="drop" className="grid md:grid-cols-2">
       <Block
-        title="Вечерние платья и комплекты"
+        title="Вечерние платья и новинки"
         sub="SENTO ALMATY · Kaspi Red 0-0-12"
-        img="/sento/p2-1.jpg"
+        img="/sento/p1-1.jpg"
         a="Смотреть каталог"
         b="Подобрать размер"
         onClickA={openCatalog}
@@ -52,7 +52,7 @@ export default function SplitBanner({ openCatalog, openSize }) {
         id="community"
         title="Шоурум в ТРЦ «Москва»"
         sub="2 этаж, бутик 216 · 10:00 – 22:00"
-        img="/sento/p6-1.jpg"
+        img="/sento/p7-1.jpg"
         a="Записаться на примерку"
         b={`Instagram ${BRAND.social.instagramHandle}`}
         onClickA={() => window.open(BRAND.social.whatsapp, '_blank')}
