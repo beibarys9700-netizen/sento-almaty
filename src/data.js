@@ -78,7 +78,12 @@ export const SPECS = {
 }
 
 // 8 актуальных позиций SENTO (пути изображений: public/sento/p1-1.jpg .. p8-8.jpg)
-const imgs = (n) => Array.from({ length: 8 }, (_, i) => `/sento/p${n}-${i + 1}.jpg`)
+// Первое фото каждой позиции — Ghost Mannequin, далее фото на модели и детали
+const imgs = (n, ghostIdx = 2) => {
+  const all = Array.from({ length: 8 }, (_, i) => `/sento/p${n}-${i + 1}.jpg`)
+  const first = all[ghostIdx - 1]
+  return [first, ...all.filter((_, i) => i !== ghostIdx - 1)]
+}
 
 export const PRODUCTS = [
   {
@@ -151,7 +156,7 @@ export const PRODUCTS = [
     defaultColor: 'black',
     relatedIds: [1, 4, 2, 7],
     pairId: 7,
-    images: { black: imgs(3) },
+    images: { black: imgs(3, 3) },
   },
   {
     id: 4,
@@ -267,7 +272,7 @@ export const PRODUCTS = [
     defaultColor: 'print',
     relatedIds: [7, 6, 5, 2],
     pairId: 6,
-    images: { print: imgs(8) },
+    images: { print: imgs(8, 3) },
   },
 ]
 

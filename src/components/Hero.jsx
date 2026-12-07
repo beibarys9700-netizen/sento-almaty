@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { BRAND } from '../brand.config'
 
 const SLIDES = [
-  '/sento/hero-3.jpg',
-  '/sento/hero-4.jpg',
-  '/sento/hero-1.jpg',
-  '/sento/hero-2.jpg',
+  { src: '/sento/hero-3.jpg', pos: 'object-[78%_20%] md:object-[center_20%]' },
+  { src: '/sento/hero-4.jpg', pos: 'object-center' },
+  { src: '/sento/hero-1.jpg', pos: 'object-[68%_20%] md:object-[center_20%]' },
+  { src: '/sento/hero-2.jpg', pos: 'object-center' },
 ]
 
 export default function Hero({ lang, openSize, openCatalog }) {
@@ -23,12 +23,12 @@ export default function Hero({ lang, openSize, openCatalog }) {
 
   return (
     <section className="relative w-full h-[calc(100vh-32px)] min-h-[600px] overflow-hidden bg-[#EAE5DF] select-none">
-      {SLIDES.map((src, i) => (
+      {SLIDES.map(({ src, pos }, i) => (
         <img
           key={src}
           src={src}
           alt={`${BRAND.name} — ${h.title[lang]} (${i + 1})`}
-          className={`absolute inset-0 w-full h-full object-cover object-[center_20%] transition-opacity duration-700 ${
+          className={`absolute inset-0 w-full h-full object-cover ${pos} transition-opacity duration-700 ${
             idx === i ? 'opacity-100' : 'opacity-0 pointer-events-none'
           }`}
         />
