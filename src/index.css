@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #FAF8F5;
+  --color-card: #F2EDE6;
+  --color-ink: #18181B;
+  --color-muted: #6B6560;
+  --color-accent: #D6B8A8;
+  --color-accent-dark: #8C6453;
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Golos Text', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+button {
+  cursor: pointer;
+}
+
+.micro {
+  @apply text-[12px] tracking-[0.06em] font-medium uppercase;
+}
+
+.ticker {
+  animation: ticker 42s linear infinite;
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
